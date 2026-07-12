@@ -127,3 +127,17 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# participant/rehearsal builds — never commit
+dashboard/
+CLAUDE.md
+GEMINI.md
+dryrun-brief.md
+dryrun-report.md
+dryrun-*
+.playwright-mcp/
+dryrun-*.png
+.claude/
+
+# rehearsal snapshots — local only, never commit
+rehearsal-checkpoints/
